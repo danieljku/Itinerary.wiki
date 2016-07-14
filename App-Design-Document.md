@@ -37,25 +37,29 @@ Users will be posting their plans on the app as well as reading and looking at o
 #### Screens
 * Login screen
 * Sign up screen
+* Create profile
+* Edit profile
 * Profile screen which has the user's post about their experience and date plans they had.
 * Create experience screen that allows the user to create their experience. Can add the city or cities that was involved as well as what they did and where they went along with their personal thoughts about the plan and experience. Allow for photos and videos to be posted along with it. Also there will be a category for what group it was for. ie. couple, friends, family.
 * Search screen asking which category the user wants to see as well as what location which leads to the news feed 
 * News feed screen that shows other people's experiences
+*************************************************************
 * Think about a follow option
+* Filter screen
 
 #### External services
 * N/A
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Login view, search view, list view, profile view, news feed view
 * View Controllers
-  * [list all view controllers you will need]
+  * Login view controller, home view controller(after login screen), profile view controller, create intinerary.
 * Other Classes
-  * [list any other classes you will need]
+  * Table view controller for the itinerary list
 
 #### Data models
-* [list all Parse data models your app will need]
+* Firebase database that holds users profile info as well as a separate one for holding all the itineraries posted.
 
 [Back to top ^](#)
 
@@ -66,24 +70,17 @@ Users will be posting their plans on the app as well as reading and looking at o
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Get wireframes and login screen ready. Also set up firebase and facebook login.
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Get creating and saving to the itinerary news feed working. Also have it stored in the profile
 
 #### Week 3
-* [goals for the week]
+* Get the search bar working and . And post on app store.
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Make UI nicer and add filter and follow functionality.
 
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
